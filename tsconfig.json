@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/eShop-e2e"
+    },
+    {
+      "path": "./apps/eShop"
+    },
+    {
+      "path": "./apps/api-gateway"
+    }
+  ]
+}
