@@ -42,3 +42,13 @@ Thumbs.db
 .nx/workspace-data
 
 test-output
+
+/generated/prisma
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Custom generated files
+apps/eShop/src/swagger-output.json

@@ -32,6 +32,7 @@ const limiter = rateLimit({
   standardHeaders: true,
   legacyHeaders: true,
   keyGenerator: (req: any) => req.ip,
+  validate: false,
 });
 app.use(limiter);
 
